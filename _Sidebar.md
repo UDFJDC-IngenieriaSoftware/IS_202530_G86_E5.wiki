@@ -1,3 +1,4 @@
 * [[Home]]
 * [[Propuesta personal]]
   * [[Propuesta individual Camila Rincon]]
+  * [[Propuesta individual Sofía Rincon]]
