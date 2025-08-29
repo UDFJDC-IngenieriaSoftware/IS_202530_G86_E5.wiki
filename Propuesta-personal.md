@@ -2,4 +2,4 @@ El objetivo de esta sección es proponer individualmente el tema y el alcance de
  Para esto cada integrante creó una presentación en la que se explica la aplicación a realizar.
 
 
-[[Propuesta Camila Rincon]]
+[[Propuesta individual Camila Rincon]]
