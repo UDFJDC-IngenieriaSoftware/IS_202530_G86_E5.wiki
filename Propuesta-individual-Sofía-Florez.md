@@ -1,1 +1,1 @@
-[Ver mi propuesta en PDF](https://github.com/user-attachments/files/22035434/PropuestaProyectoSofia.pdf)
+[PropuestaProyectoSofia](https://github.com/user-attachments/files/22035434/PropuestaProyectoSofia.pdf)
