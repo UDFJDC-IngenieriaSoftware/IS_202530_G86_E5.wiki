@@ -1,2 +1,2 @@
 # Propuesta personal
-[propuesta personal](#propuesta_personal)
+[propuesta personal](#Propuesta_personal)
