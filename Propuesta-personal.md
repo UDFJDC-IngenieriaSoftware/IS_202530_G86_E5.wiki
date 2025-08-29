@@ -14,3 +14,4 @@ Cuál es el valor agregado con respecto a otras propuestas
 Cuál es el público objetivo de la aplicación
 
 
+- (Propuesta de Camila Rincón)[[Propuesta Camila Rincon]]
