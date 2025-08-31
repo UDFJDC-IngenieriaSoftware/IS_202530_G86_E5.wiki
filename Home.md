@@ -1,9 +1,7 @@
 # Wiki Equipo 5
 
-## Propuesta individual para el proyecto
+### [[Propuesta personal]]
 
-- [[Propuesta personal]]
+### [[Lanzamiento]]
 
-## Lanzamiento del ciclo 1 
-
-- [[Lanzamiento]]
+### [[Propuesta consolidada]]
