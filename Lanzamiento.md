@@ -36,10 +36,6 @@ PHOF HUB
 29. Ningún integrante puede trabajar solo en una tarea crítica; siempre debe haber apoyo o revisión.
 
 # Tabla de integrantes
-Dilan Guisseppe Triana Jiménez - 20221020100
-Carmen Sofía Flórez Juajibioy 20221020140
-Cristianos Santiago López cadena 20222020027
-Juliana Camila Rincón Rojas 20231020013
 
 | Apellido        | Nombre               | Código      | Usuario GitHub |
 |-----------------|----------------------|-------------|----------------|
