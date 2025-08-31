@@ -3,3 +3,7 @@
 ## Propuesta individual para el proyecto
 
 - [[Propuesta personal]]
+
+## Lanzamiento del ciclo 1 
+
+- [[Lanzamiento]]
