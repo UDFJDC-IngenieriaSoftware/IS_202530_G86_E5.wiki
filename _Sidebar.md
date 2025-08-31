@@ -5,3 +5,5 @@
   * [[Propuesta individual Dilan Triana]]
 
 * [[Lanzamiento]]
+
+* [[Propuesta consolidada]]
