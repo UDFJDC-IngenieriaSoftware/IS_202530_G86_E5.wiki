@@ -39,7 +39,7 @@ PHOF HUB
 
 | Apellido        | Nombre               | Código      | Usuario GitHub |
 |-----------------|----------------------|-------------|----------------|
-| Triana Jiménez  | Dilan Guisseppe      | 20221020100 |
+| Triana Jiménez  | Dilan Guisseppe      | 20221020100 | Dtriana7       |
 | Flórez Juajibioy| Carmen Sofía         | 20221020140 |
 | López Cadena    | Cristianos Santiago  | 20222020027 |
 | Rincón Rojas    | Juliana Camila       | 20231020013 | cam123r        |
