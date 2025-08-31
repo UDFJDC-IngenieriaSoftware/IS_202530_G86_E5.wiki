@@ -3,3 +3,4 @@
 ## Propuesta individual para el proyecto
 
 - [[Propuesta personal]]
+- [[Lanzamiento]]
