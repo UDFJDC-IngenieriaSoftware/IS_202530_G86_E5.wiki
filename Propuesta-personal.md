@@ -7,3 +7,5 @@ El objetivo de esta sección es proponer individualmente el tema y el alcance de
 [[Propuesta individual Sofia Florez]]
 
 [[Propuesta individual Dilan Triana]]
+
+[[Propuesta individual Cristian Lopez]]

@@ -1,5 +1,5 @@
 # Líder del grupo
-Cristianos Santiago López cadena 20222020027
+Cristian Santiago López cadena 20222020027
 
 # Nombre de la aplicación 
 PHOF HUB
@@ -40,6 +40,6 @@ PHOF HUB
 | Apellido        | Nombre               | Código      | Usuario GitHub |
 |-----------------|----------------------|-------------|----------------|
 | Triana Jiménez  | Dilan Guisseppe      | 20221020100 | Dtriana7       |
-| Flórez Juajibioy| Carmen Sofía         | 20221020140 |
-| López Cadena    | Cristianos Santiago  | 20222020027 |
+| Flórez Juajibioy| Carmen Sofía         | 20221020140 | Sofiaflorezz   |
+| López Cadena    | Cristian Santiago    | 20222020027 | CristianLopez21|
 | Rincón Rojas    | Juliana Camila       | 20231020013 | cam123r        |
