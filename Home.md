@@ -6,6 +6,4 @@
 
 ### [[Propuesta consolidada]]
 
-### [[PROJECT MANAGEMENT PLAN (PMP)]]
-
-### [[Documento Especificacion de Requisitos (SRS)]]
+### [[Documentacion]]
