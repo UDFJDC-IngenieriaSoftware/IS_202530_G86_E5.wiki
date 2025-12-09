@@ -1,5 +1,9 @@
 ### [[PROJECT MANAGEMENT PLAN (PMP)]]
 
-### [[Documento Especificacion de Requisitos (SRS)]]
+### [[Especificacion de Requisitos (SRS)]]
 
-### [[Documento de estimacion del proyecto]]
+### [[Estimacion del proyecto]]
+
+### [[Diseño del Sistema]]
+
+### [[Plan de Gestion del Riesgo]]
