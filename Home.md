@@ -16,7 +16,7 @@ Información del pitch de lanzamiento, motivación y visión inicial del proyect
 ### 🧩 [Propuesta consolidada](Propuesta-consolidada)
 Documento que reúne y unifica las propuestas individuales en una visión común de equipo.
 
-### 📄 [Documentación](Documentacion)
+### 📄 [Documentación](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E5/wiki/%23-%F0%9F%93%84-Documentaci%C3%B3n-del-Proyecto#-project-management-plan-pmp)
 Toda la documentación formal del proyecto, organizada y estructurada.
 
 ### 🎥 [Video presentación del proyecto](Video-presentacion-del-proyecto)
@@ -24,23 +24,6 @@ Acceso directo a la presentación audiovisual del proyecto final.
 
 ---
 
-## 📚 Otras secciones del Wiki
-
-- **[Diseño del Sistema](Diseno-del-Sistema)**
-- **[Documentación técnica y funcional](Documentacion)**
-- **[Especificación de Requisitos (SRS)](Especificacion-de-Requisitos-SRS)**
-- **[Estimación del proyecto](Estimacion-del-proyecto)**
-- **[Plan de Gestión del Riesgo](Plan-de-Gestion-del-Riesgo)**
-- **[Project Management Plan (PMP)](PROJECT-MANAGEMENT-PLAN-PMP)**
-- **Propuestas individuales**
-  - [Camila Rincón](Propuesta-individual-Camila-Rincon)
-  - [Cristian López](Propuesta-individual-Cristian-Lopez)
-  - [Dilan Triana](Propuesta-individual-Dilan-Triana)
-  - [Sofía Florez](Propuesta-individual-Sofia-Florez)
-- **[Trazabilidad del PMP](Trazabilidad-del-PMP)**
-- **[Video presentación del proyecto](Video-presentacion-del-Proyecto)**
-
----
 
 ## ✨ Pie de página (opcional)
 
